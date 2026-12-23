@@ -226,3 +226,8 @@ lerna-debug.log*
 *.swp
 *.swo
 *~
+
+# Local runtime (added 2026-12-23)
+data/
+server-local.js
+*.backup.*
